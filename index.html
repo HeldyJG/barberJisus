@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbería Yisus — Tu Corte a tu Estilo</title>
+  <meta name="description" content="Barbería Yisus: tu barbería de confianza. Especialistas en fades, cortes modernos, barba y diseños. Reserva tu cita ahora y luce diferente." />
+  <meta property="og:title" content="Barbería Yisus — Cortes con Actitud" />
+  <meta property="og:description" content="Especialistas en fades, cortes modernos, barba y diseños. Reserva tu cita ahora." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">✂</span>
+        <div class="logo-text">
+          <span class="logo-name">YISUS</span>
+          <span class="logo-sub">BARBERSHOP</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active" id="nav-home">Inicio</a></li>
+        <li><a href="#services" class="nav-link" id="nav-services">Servicios</a></li>
+        <li><a href="#team" class="nav-link" id="nav-team">Equipo</a></li>
+        <li><a href="#gallery" class="nav-link" id="nav-gallery">Galería</a></li>
+        <li><a href="#location" class="nav-link" id="nav-location">Ubicación</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">
+        <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg" id="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content" id="hero-content">
+      <div class="hero-badge">
+        <span class="badge-line"></span>
+        <span class="badge-text">BARBERÍA PREMIUM</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title" id="hero-heading">
+        <span class="hero-title-main">TU CORTE</span>
+        <span class="hero-title-accent">A TU ESTILO</span>
+      </h1>
+      <p class="hero-description">
+        Barbería Yisus: donde el estilo se convierte en arte. Especialistas en fades perfectos, 
+        cortes modernos, barba y diseños únicos. Experiencia premium, resultados que hablan solos.
+      </p>
+      <div class="hero-cta-group">
+        <a href="https://wa.me/981296974?text=Hola!%20Quiero%20reservar%20una%20cita" class="btn-primary btn-lg" id="hero-cta-primary" target="_blank" rel="noopener">
+          <span>Reservar Cita</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+        <a href="#services" class="btn-outline btn-lg" id="hero-cta-secondary">
+          Ver Servicios
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Clientes Felices</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Años de Experiencia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Servicios Premium</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span class="scroll-dot"></span>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="section services-section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title" id="services-heading">Nuestros Servicios</h2>
+        <p class="section-description">Cada servicio es una experiencia diseñada para que salgas sintiéndote diferente.</p>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card" data-animate="fade-up" data-delay="0" id="service-fade">
+          <div class="service-card-img">
+            <img src="images/gallery/degradado.jpg" alt="Fade perfecto - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 44 C20 28 26 20 32 20 C38 20 44 28 44 44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="20" y1="44" x2="44" y2="44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="26" y1="36" x2="38" y2="36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Fade / Degradado</h3>
+            <p class="service-desc">El fade perfecto que define tu estilo. Degradado preciso desde piel hasta la longitud deseada.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/20</span>
+              <span class="service-duration">⏱ 35 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="200" id="service-beard">
+          <div class="service-card-img">
+            <img src="images/gallery/corte.jpg" alt="Arreglo de barba premium - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 48 L16 20 Q16 16 20 16 L44 16 Q48 16 48 20 L48 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M12 48 L52 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M24 16 L24 10 Q24 8 26 8 L38 8 Q40 8 40 10 L40 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Corte Clásico</h3>
+            <p class="service-desc">El clásico que nunca falla. Corte limpio y estructurado que te mantiene siempre elegante.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/20</span>
+              <span class="service-duration">⏱ 30 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="200" id="service-beard">
+          <div class="service-card-img">
+            <img src="images/gallery/barba.jpg" alt="Arreglo de barba premium - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="22" r="12" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M16 48 C16 36 22 32 32 32 C42 32 48 36 48 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M22 38 C22 42 27 46 32 46 C37 46 42 42 42 38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Arreglo de Barba</h3>
+            <p class="service-desc">Definición, línea y cuidado total de tu barba. Terminado con productos premium para un acabado impecable.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/15</span>
+              <span class="service-duration">⏱ 10 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="300" id="service-design">
+          <div class="service-card-img">
+            <img src="images/gallery/diseño1.png" alt="Diseño artístico en cabello - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 52 L28 20 L36 36 L44 28 L52 52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="44" cy="18" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M42 16 L44 18 L48 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Diseños & Líneas</h3>
+            <p class="service-desc">Arte en tu cabello. Diseños geométricos, líneas y detalles creativos que hacen que todos te miren.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/35</span>
+              <span class="service-duration">⏱ 45 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="200" id="service-beard">
+          <div class="service-card-img">
+            <img src="images/gallery/corte-niño.jpg" alt="Arreglo de barba premium - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="26" r="14" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M20 48 C20 40 26 36 32 36 C38 36 44 40 44 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M24 22 Q32 18 40 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="26" cy="27" r="2" fill="currentColor"/>
+              <circle cx="38" cy="27" r="2" fill="currentColor"/>
+              <path d="M27 32 Q32 35 37 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Corte Infantil</h3>
+            <p class="service-desc">Para los más pequeños de la familia. Paciencia, cuidado y el mejor corte para los campeones del hogar.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/20</span>
+              <span class="service-duration">⏱ 20 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="200" id="service-beard">
+          <div class="service-card-img">
+            <img src="images/gallery/corte-completo.jpg" alt="Arreglo de barba premium - Barbería Yisus" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 8 L36 20 L48 20 L39 28 L42 40 L32 33 L22 40 L25 28 L16 20 L28 20 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <circle cx="32" cy="52" r="4" stroke="currentColor" stroke-width="2"/>
+              <line x1="32" y1="40" x2="32" y2="48" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Combo Completo</h3>
+            <p class="service-desc">El paquete estrella: corte + barba + diseño. La experiencia premium total que mereces.</p>
+            <div class="service-footer">
+              <span class="service-price">Desde S/45</span>
+              <span class="service-duration">⏱ 45 min</span>
+            </div>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EQUIPO ===================== -->
+  <section class="section team-section" id="team" aria-labelledby="team-heading">
+    <div class="team-bg-pattern" aria-hidden="true"></div>
+    <div class="section-particles" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Nuestros profesionales</span>
+        <h2 class="section-title" id="team-heading">El Equipo</h2>
+        <p class="section-description">Barberos expertos listos para transformar tu imagen.</p>
+      </div>
+      <div class="team-grid">
+
+        <article class="team-card" data-animate="fade-up" data-delay="0" id="barber-yisus">
+          <div class="team-card-img">
+            <img src="images/team/yoee.jpg" alt="Yisus" loading="lazy" />
+            <div class="team-flag">🇩🇴</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Yoees</h3>
+            <span class="team-role">Barbero fundador</span>
+            <div class="team-specialties">
+              <span class="specialty-tag">Fade</span>
+              <span class="specialty-tag">Diseños</span>
+              <span class="specialty-tag">Barba</span>
+            </div>
+          </div>
+          <div class="team-overlay">
+            <p class="team-bio">Más de 5 años dando los mejores cortes. Especialista en fades precisos y diseños creativos.</p>
+            <a href="https://wa.me/981296974?text=Quiero%20reservar%20con%20Yoees" class="btn-primary btn-sm" id="book-yisus" target="_blank" rel="noopener">Reservar</a>
+          </div>
+        </article>
+
+        <article class="team-card" data-animate="fade-up" data-delay="150" id="barber-2">
+          <div class="team-card-img">
+            <img src="images/team/alexander.png" alt="Alexander" loading="lazy" />
+            <div class="team-flag">🇩🇴</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Alexander Sampen</h3>
+            <span class="team-role">Barbero Senior</span>
+            <div class="team-specialties">
+              <span class="specialty-tag">Clásicos</span>
+              <span class="specialty-tag">Barba</span>
+            </div>
+          </div>
+          <div class="team-overlay">
+            <p class="team-bio">Maestro del corte clásico y el arreglo de barba. Precisión y detalle en cada servicio.</p>
+            <a href="https://wa.me/981296974?text=Quiero%20reservar%20con%20Alexander" class="btn-primary btn-sm" id="book-junior" target="_blank" rel="noopener">Reservar</a>
+          </div>
+        </article>
+
+        <article class="team-card" data-animate="fade-up" data-delay="300" id="barber-3">
+          <div class="team-card-img">
+            <img src="images/team/barbero 2.jpg" alt="Miguel" loading="lazy" />
+            <div class="team-flag">🇩🇴</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Miguel</h3>
+            <span class="team-role"> Barbero Especialista</span>
+            <div class="team-specialties">
+              <span class="specialty-tag">Diseños</span>
+              <span class="specialty-tag">Arte</span>
+              <span class="specialty-tag">Fade</span>
+            </div>
+          </div>
+          <div class="team-overlay">
+            <p class="team-bio">Artista del cabello. Sus diseños son únicos e irrepetibles. Cada cliente es una obra de arte.</p>
+            <a href="https://wa.me/981296974?text=Quiero%20reservar%20con%20Miguel" class="btn-primary btn-sm" id="book-miguel" target="_blank" rel="noopener">Reservar</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+    <div class="section-particles" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Nuestro trabajo</span>
+        <h2 class="section-title" id="gallery-heading">Galería</h2>
+        <p class="section-description">Cada foto habla por sí sola. Esto es lo que hacemos.</p>
+      </div>
+      <div class="gallery-showcase" data-animate="fade-up">
+        <div class="showcase-featured" id="showcase-featured">
+          <img src="images/gallery/diseño1.png" alt="Diseño 1" id="showcase-img" loading="eager" />
+          <span class="showcase-label" id="showcase-label">Diseño 1</span>
+          <button class="showcase-arrow showcase-arrow--prev" id="showcase-prev" aria-label="Anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15,18 9,12 15,6"/></svg>
+          </button>
+          <button class="showcase-arrow showcase-arrow--next" id="showcase-next" aria-label="Siguiente">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+          </button>
+        </div>
+        <div class="showcase-dots" id="showcase-dots"></div>
+        <div class="showcase-thumbs" id="showcase-thumbs">
+          <button class="showcase-thumb" data-index="9"><img src="images/gallery/fondo1.jpg" alt="Sala de Trabajo" /></button>
+          <button class="showcase-thumb" data-index="4"><img src="images/gallery/diseño5.png" alt="Diseños" /></button>
+          <button class="showcase-thumb active" data-index="0"><img src="images/gallery/diseño1.png" alt="Diseño 1" /></button>
+          <button class="showcase-thumb" data-index="1"><img src="images/gallery/diseño2.png" alt="Diseños" /></button>
+          <button class="showcase-thumb" data-index="2"><img src="images/gallery/diseño3.png" alt="Diseños" /></button>
+          <button class="showcase-thumb" data-index="3"><img src="images/gallery/diseño4.png" alt="Diseños" /></button>
+          <button class="showcase-thumb" data-index="5"><img src="images/gallery/diseño6.jpg" alt="Diseños" /></button>
+          <button class="showcase-thumb" data-index="6"><img src="images/gallery/equipo.png" alt="Equipo" /></button>
+          <button class="showcase-thumb" data-index="7"><img src="images/gallery/equipo2.jpg" alt="Equipo" /></button>
+          <button class="showcase-thumb" data-index="8"><img src="images/gallery/equipo3.jpg" alt="Equipo" /></button>
+          
+          <button class="showcase-thumb" data-index="10"><img src="images/gallery/fondo2.jpg" alt="Sala de Trabajo" /></button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===================== TESTIMONIOS (oculto) =====================
+  <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Lo que dicen</span>
+        <h2 class="section-title" id="testimonials-heading">Testimonios</h2>
+        <p class="section-description">Más de 500 clientes satisfechos no pueden estar equivocados.</p>
+      </div>
+      <div class="testimonials-slider-wrap" data-animate="fade-up">
+        <div class="testimonials-track" id="testimonials-track">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">"El mejor fade que me han hecho en la vida. Yisus es un artista con la máquina. Definitivamente mi barbería de por vida."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #C9A227, #7a5c00);">JM</div>
+              <div>
+                <span class="author-name">José M.</span>
+                <span class="author-detail">Cliente frecuente</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">"Vine por primera vez y quedé impresionado. El ambiente, la atención y el resultado son de otro nivel. Muy recomendado."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #2D8A4E, #1A5C32);">CR</div>
+              <div>
+                <span class="author-name">Carlos R.</span>
+                <span class="author-detail">Nuevo cliente</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">"Llevé a mi hijo y quedó enamorado. Muy pacientes con los niños y el corte quedó increíble. ¡Volvemos pronto!"</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #7B3FBE, #4A1F80);">AP</div>
+              <div>
+                <span class="author-name">Ana P.</span>
+                <span class="author-detail">Madre de cliente</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">"El diseño que me hicieron no lo encontré en ninguna otra barbería. Totalmente únicos y creativos. Siempre vuelvo."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #E05A2B, #8B2E0E);">RL</div>
+              <div>
+                <span class="author-name">Rafael L.</span>
+                <span class="author-detail">Cliente frecuente</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="slider-controls" aria-label="Controles del carrusel">
+          <button class="slider-btn slider-btn--prev" id="slider-prev" aria-label="Testimonio anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15,18 9,12 15,6"/></svg>
+          </button>
+          <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Testimonios"></div>
+          <button class="slider-btn slider-btn--next" id="slider-next" aria-label="Siguiente testimonio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9,18 15,12 9,6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+-->
+
+  <section class="section booking-section" id="booking" aria-labelledby="booking-heading">
+    <div class="section-particles" aria-hidden="true"></div>
+    <div class="container">
+      <div class="booking-inner" data-animate="fade-up">
+        <div class="booking-text">
+          <span class="section-tag">Reserva fácil</span>
+          <h2 class="section-title" id="booking-heading">¿Cómo Reservar?</h2>
+          <div class="booking-steps">
+            <div class="booking-step">
+              <span class="step-num">01</span>
+              <div>
+                <h4>Elige tu Servicio</h4>
+                <p>Selecciona el servicio que quieres de nuestra lista.</p>
+              </div>
+            </div>
+            <div class="booking-step">
+              <span class="step-num">02</span>
+              <div>
+                <h4>Escríbenos por WhatsApp</h4>
+                <p>Contáctanos directamente y cuéntanos qué quieres.</p>
+              </div>
+            </div>
+            <div class="booking-step">
+              <span class="step-num">03</span>
+              <div>
+                <h4>Confirma tu Cita</h4>
+                <p>Te confirmaremos fecha y hora disponible de inmediato.</p>
+              </div>
+            </div>
+            <div class="booking-step">
+              <span class="step-num">04</span>
+              <div>
+                <h4>¡Luce Diferente!</h4>
+                <p>Llega, relájate y sal transformado con el mejor estilo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="booking-cta-card">
+          <div class="booking-card-icon">✂</div>
+          <h3>Reserva Ahora</h3>
+          <p>Disponible de Lunes a Sábado. Respuesta inmediata por WhatsApp.</p>
+          <a href="https://wa.me/981296974?text=Hola!%20Quiero%20reservar%20una%20cita%20en%20Barber%C3%ADa%20Yisus" class="btn-primary btn-lg btn-full" id="booking-cta-btn" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Reservar por WhatsApp
+          </a>
+          <div class="booking-hours">
+            <div class="hour-row"><span>Lun - Vie</span><span>9:00 AM - 8:00 PM</span></div>
+            <div class="hour-row"><span>Sábado</span><span>8:00 AM - 6:00 PM</span></div>
+            <div class="hour-row"><span>Domingo</span><span>Cerrado</span></div>
+          </div>
+          <div class="status-badge" id="status-badge">
+            <span class="status-dot" id="status-dot"></span>
+            <span id="status-text">Verificando horario...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== UBICACIÓN ===================== -->
+  <section class="section location-section" id="location" aria-labelledby="location-heading">
+    <div class="section-particles" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Encuéntranos</span>
+        <h2 class="section-title" id="location-heading">Ubicación</h2>
+        <p class="section-description">Ven a visitarnos, estamos esperándote.</p>
+      </div>
+      <div class="location-inner">
+        <div class="location-map-wrap" data-animate="fade-left">
+          <iframe
+            id="location-map"
+            title="Ubicación de Barbería Yisus"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.0!2d-99.1332!3d19.4326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBarberia+Yisus!5e0!3m2!1ses!2smx!4v1"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="location-info" data-animate="fade-right">
+          <div class="info-block">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Dirección</h4>
+              <p>Tu Dirección Aquí<br/>Ciudad, País</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Horario</h4>
+              <p>Lun - Vie: 9:00 AM – 8:00 PM<br/>Sábado: 8:00 AM – 6:00 PM<br/>Domingo: Cerrado</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon">📱</div>
+            <div>
+              <h4>Contacto</h4>
+              <p><a href="tel:+TUNUMERO">+X (XXX) XXX-XXXX</a></p>
+            </div>
+          </div>
+          <div class="location-actions">
+            <a href="https://wa.me/981296974" class="btn-primary" id="location-whatsapp" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              WhatsApp
+            </a>
+            <a href="https://maps.google.com/?q=Tu+Direccion+Aqui" class="btn-outline" id="location-maps" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 13 8 13s8-7.75 8-13a8 8 0 0 0-8-8z"/></svg>
+              Cómo Llegar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="nav-logo footer-logo" aria-label="Inicio">
+              <span class="logo-icon">✂</span>
+              <div class="logo-text">
+                <span class="logo-name">YISUS</span>
+                <span class="logo-sub">BARBERSHOP</span>
+              </div>
+            </a>
+            <p class="footer-tagline">Estilo que habla por sí solo. Visítanos y experimenta la diferencia.</p>
+            <div class="social-links" aria-label="Redes sociales">
+              <a href="https://www.instagram.com/yisusbarbershop16/?hl=es" class="social-link" id="social-instagram" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://www.tiktok.com/@yisusbarbershop16" class="social-link" id="social-tiktok" target="_blank" rel="noopener" aria-label="TikTok">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=100090898765510" class="social-link" id="social-facebook" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://wa.me/981296974" class="social-link" id="social-whatsapp-footer" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Navegación</h4>
+            <ul class="footer-links">
+              <li><a href="#hero">Inicio</a></li>
+              <li><a href="#services">Servicios</a></li>
+              <li><a href="#team">Equipo</a></li>
+              <li><a href="#gallery">Galería</a></li>
+              <li><a href="#location">Ubicación</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Servicios</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Fade / Degradado</a></li>
+              <li><a href="#services">Corte Clásico</a></li>
+              <li><a href="#services">Arreglo de Barba</a></li>
+              <li><a href="#services">Diseños & Líneas</a></li>
+              <li><a href="#services">Corte Infantil</a></li>
+              <li><a href="#services">Combo Completo</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Contacto</h4>
+            <ul class="footer-links footer-contact">
+              <li>📍 Tu Dirección Aquí</li>
+              <li>📱 <a href="tel:+981296974">+52 981 296 974</a></li>
+              <li>💬 <a href="https://wa.me/981296974" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+              <li>📸 <a href="https://www.instagram.com/yisusbarbershop16/?hl=es" target="_blank" rel="noopener">@yisusbarbershop16</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Barbería Yisus. Todos los derechos reservados.</p>
+        <p class="footer-craft">Hecho con ✂ y pasión.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOAT ===================== -->
+  <a href="https://wa.me/981296974?text=Hola!%20Quiero%20reservar%20una%20cita%20en%20Barber%C3%ADa%20Yisus" 
+     class="whatsapp-float" 
+     id="whatsapp-float-btn"
+     target="_blank" 
+     rel="noopener"
+     aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="whatsapp-tooltip">¡Reserva tu cita!</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

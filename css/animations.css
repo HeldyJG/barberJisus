@@ -1,0 +1,268 @@
+/* =============================================
+   BARBERÍA YISUS — Animations
+   ============================================= */
+
+/* --- Hero Entrance Animations --- */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-slide-right {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* --- Floating Particles --- */
+@keyframes float-particle {
+  0% {
+    opacity: 0;
+    transform: translateY(100vh) translateX(0) scale(0);
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10vh) translateX(var(--drift, 20px)) scale(1.5);
+  }
+}
+
+@keyframes particle-drift {
+  0%   { opacity: 0; transform: translate(0, 0) scale(0.3); }
+  15%  { opacity: 0.15; }
+  50%  { opacity: 0.1; transform: translate(var(--drift-x, 20px), var(--drift-y, -10px)) scale(1); }
+  85%  { opacity: 0.15; }
+  100% { opacity: 0; transform: translate(var(--drift-x2, 40px), var(--drift-y2, -20px)) scale(0.3); }
+}
+
+/* --- Scroll Dot Bounce --- */
+@keyframes scroll-dot-anim {
+  0%, 100% {
+    top: 6px;
+    opacity: 1;
+  }
+  50% {
+    top: 20px;
+    opacity: 0.3;
+  }
+}
+
+/* --- WhatsApp Bounce --- */
+@keyframes wa-bounce {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+  }
+  10% {
+    transform: scale(1.08) translateY(-6px);
+  }
+  20% {
+    transform: scale(1) translateY(0);
+  }
+  30% {
+    transform: scale(1.05) translateY(-4px);
+  }
+  40% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* --- Status Dot Pulse --- */
+@keyframes pulse-dot {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(37, 211, 102, 0);
+  }
+}
+
+/* --- Shimmer / Gold Shine --- */
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* --- Gentle Float --- */
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* --- Gold Line Expand --- */
+@keyframes gold-line {
+  from {
+    width: 0;
+  }
+  to {
+    width: 60px;
+  }
+}
+
+/* --- Card Stagger Fade --- */
+@keyframes stagger-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Lightbox Open --- */
+@keyframes lightbox-open {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.lightbox-content {
+  animation: lightbox-open 0.3s var(--ease-out) forwards;
+}
+
+/* --- Gradient Text Shimmer for CTA --- */
+.btn-primary {
+  background-size: 200% auto;
+}
+
+/* --- Page Load Bar (top of page) --- */
+.page-load-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+  z-index: 9999;
+  animation: page-load 1.2s var(--ease-out) forwards;
+}
+
+@keyframes page-load {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* --- Number Counter (for stats) --- */
+.stat-number.counting {
+  display: inline-block;
+}
+
+/* --- Hover ring on team avatar --- */
+.team-card::after {
+  content: '';
+  position: absolute;
+  top: var(--spacing-2xl);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 2px dashed rgba(201, 162, 39, 0.15);
+  transition: all var(--transition-med);
+  pointer-events: none;
+}
+
+.team-card:hover::after {
+  border-color: rgba(201, 162, 39, 0.4);
+  transform: translateX(-50%) rotate(45deg) scale(1.05);
+}
+
+/* --- Glow pulse on featured service --- */
+.service-card.featured {
+  animation: featured-glow 3s ease-in-out infinite;
+}
+
+@keyframes featured-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(201, 162, 39, 0);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(201, 162, 39, 0.15);
+  }
+}
+
+/* --- Navbar link underline slide --- */
+.nav-link::after {
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Showcase image crossfade --- */
+
+/* --- Showcase thumb active indicator --- */
+.showcase-thumb {
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* --- Booking step hover --- */
+.booking-step {
+  transition: transform var(--transition-fast);
+}
+
+.booking-step:hover {
+  transform: translateX(6px);
+}
+
+/* --- Footer link hover padding transition --- */
+.footer-links li a {
+  display: inline-block;
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+/* --- Section tag line grow --- */
+.section-tag::before,
+.section-tag::after {
+  transition: width 0.6s var(--ease-out) 0.2s;
+  width: 0;
+}
+
+.section-header.animated .section-tag::before,
+.section-header.animated .section-tag::after {
+  width: 30px;
+}
+
+/* --- Hover glow on social links --- */
+.social-link {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Scroll progress indicator --- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light));
+  z-index: 1001;
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.1s linear;
+}

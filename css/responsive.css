@@ -1,0 +1,300 @@
+/* =============================================
+   BARBERÍA YISUS — Responsive Styles
+   ============================================= */
+
+/* ---------- 1200px (Large Desktops) ---------- */
+@media (max-width: 1200px) {
+  :root {
+    --container-max: 960px;
+    --section-py: 80px;
+  }
+  
+  .services-grid {
+    gap: var(--spacing-md);
+  }
+}
+
+/* ---------- 992px (Tablets / Small Laptops) ---------- */
+@media (max-width: 992px) {
+  :root {
+    --container-max: 720px;
+    --section-py: 70px;
+  }
+
+  /* Navbar */
+  .nav-links {
+    display: none; /* Hidden by default, toggled via JS */
+    flex-direction: column;
+    position: absolute;
+    top: var(--navbar-h);
+    left: 0;
+    right: 0;
+    background: var(--navbar-mobile-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: var(--spacing-xl) 0;
+    border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+    gap: var(--spacing-lg);
+    box-shadow: var(--shadow-dark);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .theme-toggle {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .hamburger {
+    display: flex;
+    margin-left: 0;
+  }
+
+  .nav-cta {
+    display: none; /* Hide button on nav, show in mobile menu or hero */
+  }
+
+  .nav-links .nav-cta-mobile {
+    display: inline-flex;
+    margin-top: var(--spacing-md);
+  }
+
+  /* Hero */
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-badge {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  /* Services Grid */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Team Grid */
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .team-card-img {
+    height: 300px;
+  }
+
+  /* Gallery */
+  .showcase-featured {
+    aspect-ratio: 4 / 3;
+  }
+
+  .showcase-thumb {
+    width: 75px;
+    height: 60px;
+  }
+
+  /* Booking Section */
+  .booking-inner {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+  }
+
+  .booking-cta-card {
+    position: static;
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  /* Location Section */
+  .location-inner {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+  }
+
+  .location-map-wrap {
+    order: 2;
+  }
+
+  .location-info {
+    order: 1;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-2xl);
+  }
+}
+
+/* ---------- 768px (Tablets / Large Mobiles) ---------- */
+@media (max-width: 768px) {
+  :root {
+    --container-max: 540px;
+    --section-py: 60px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 580px;
+  }
+
+  .hero-stats {
+    display: none; /* Hide stats on smaller mobiles */
+  }
+
+  /* Team */
+  .team-card-img {
+    height: 260px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    min-width: 100%;
+  }
+
+  /* Footer */
+  .footer-bottom .container {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    text-align: center;
+  }
+}
+
+/* ---------- 576px (Mobiles) ---------- */
+@media (max-width: 576px) {
+  :root {
+    --container-max: 100%;
+    --spacing-xl: 1.25rem; /* Reduce side padding slightly */
+  }
+
+  /* Hero */
+  .hero-title-main {
+    font-size: clamp(3.5rem, 15vw, 5rem);
+  }
+
+  .hero-title-accent {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn-primary,
+  .hero-cta-group .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Services Grid */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card-img {
+    height: 180px;
+  }
+
+  /* Team Grid */
+  .team-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .team-card-img {
+    height: 280px;
+  }
+
+  /* Gallery */
+  .showcase-featured {
+    aspect-ratio: 4 / 3;
+  }
+
+  .showcase-thumbs {
+    gap: 6px;
+  }
+
+  .showcase-thumb {
+    width: 65px;
+    height: 52px;
+  }
+
+  .showcase-arrow {
+    width: 36px;
+    height: 36px;
+    opacity: 1;
+  }
+
+  .showcase-label {
+    font-size: 0.85rem;
+    bottom: var(--spacing-sm);
+    left: var(--spacing-sm);
+  }
+
+  /* Location */
+  .location-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .location-actions .btn-primary,
+  .location-actions .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+
+  .footer-brand {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-links-col {
+    text-align: center;
+  }
+
+  /* Floating WhatsApp Button position adjustment */
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .whatsapp-tooltip {
+    display: none; /* Tooltip doesn't work well on mobile hover */
+  }
+}
